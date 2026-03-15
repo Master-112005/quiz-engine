@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peblo Quiz Engine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <main class="container">
+    <h1>Peblo Quiz Engine</h1>
+    <p class="subtitle">Upload a PDF, generate quiz questions, and launch a quick adaptive quiz.</p>
+
+    <section class="card">
+      <h2>1) Ingest PDF</h2>
+      <form id="ingest-form">
+        <input id="pdf-file" type="file" accept="application/pdf" required />
+        <input id="grade" type="text" placeholder="Grade (example: 8)" />
+        <input id="subject" type="text" placeholder="Subject (example: Science)" />
+        <div class="action-row">
+          <button type="submit">Upload PDF</button>
+          <button id="generate-btn" type="button">Generate Questions</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>2) Start Quiz</h2>
+      <input id="topic-filter" type="text" placeholder="Optional topic filter" />
+      <select id="difficulty-filter">
+        <option value="easy">easy</option>
+        <option value="medium" selected>medium</option>
+        <option value="hard">hard</option>
+      </select>
+      <button id="start-btn">Start Quiz</button>
+    </section>
+
+    <pre id="status"></pre>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

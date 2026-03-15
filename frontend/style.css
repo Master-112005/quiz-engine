@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.subtitle {
+  margin-top: 0;
+  color: #555;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 14px 0;
+  border: 1px solid #e6e8eb;
+}
+
+input,
+select,
+button {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+}
+
+button {
+  background: #0064d2;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.action-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.action-row button {
+  width: 50%;
+  margin-top: 0;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.row input,
+.row button {
+  margin-top: 0;
+}
+
+.option {
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid #dce2e8;
+  border-radius: 6px;
+  background: #fafbfd;
+}
+
+pre {
+  background: #111827;
+  color: #cde6ff;
+  padding: 12px;
+  border-radius: 8px;
+  min-height: 80px;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 640px) {
+  .action-row {
+    flex-direction: column;
+  }
+
+  .action-row button {
+    width: 100%;
+  }
+}

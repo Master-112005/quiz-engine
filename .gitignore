@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+*.log
+
+.venv/
+venv/
+
+.env
+backend/.env
+backend/data/pdfs/*.pdf

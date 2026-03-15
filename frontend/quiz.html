@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peblo Quiz Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="quiz">
+  <main class="container">
+    <h1>Quiz Runner</h1>
+
+    <section class="card">
+      <div class="row">
+        <input id="student-id" type="text" value="S001" placeholder="Student ID" />
+        <button id="next-btn" type="button">Load Question</button>
+        <a href="/frontend/index.html">Back</a>
+      </div>
+      <p id="meta"></p>
+      <h2 id="question-text">Press "Load Question" to begin.</h2>
+      <div id="options"></div>
+      <button id="submit-btn" type="button">Submit Answer</button>
+    </section>
+
+    <pre id="result"></pre>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
